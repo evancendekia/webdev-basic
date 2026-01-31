@@ -1,0 +1,115 @@
+.title {
+    font-style: italic;
+    color: rgb(0, 0, 0);
+}
+h1, h2, h3, p {
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+.items {
+    display: flex;
+    justify-content: center;
+}
+.item {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    background-color: gainsboro;
+}
+.portrait {
+    width: 260px;
+    height: 350px;
+}
+.landscape {
+    width: 350px;
+    height: 240px;
+}
+h3, p {
+   text-align: center;
+   padding: 5px;
+   color: steelblue;
+}
+
+/* full background image css */
+/* body { 
+   background-image: url("assets/bg.jpg");
+   background-size: cover;    
+} */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.tab {
+    /* background-color: gainsboro; */
+    background-image: linear-gradient(rgb(255, 213, 2), rgb(255, 234, 150));
+    width: 300px;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+h1.name {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: black;
+}
+h2.price {
+    font-size: 38px;
+    color: black;
+}
+
+.list {
+    list-style-type: disc;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.list li {
+    margin-top: 20px;
+    color: black;
+}
+
+hr {
+    height: 7px;
+    width: 80%;
+    margin: auto;
+    /* background-color: rgb(219, 84, 75); */
+    background-color: black;
+    border: none;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+
+button {
+  /* background-color: rgba(219, 85, 75, 0.616); */
+  background : linear-gradient( 90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.18) 100% ),#141414;
+  border-radius: 8px;
+  color: white;
+  padding: 8px;
+  border: none;
+  font-size: 20pt;
+}
+button:hover {
+  transform: scale(1.2, 1.2);
+  /* background-color: rgb(219, 85, 75); */
+  background : linear-gradient( 90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.18) 100% ),#141414;
+  cursor: pointer;
+}
+.button-center {
+  display: flex;
+  justify-content: center;
+}
+
+/* not from timedoor module */
+.list del {
+  color: #999;                 /* keep text muted */
+  text-decoration-line: line-through;
+  text-decoration-thickness: 3px; /* 🔥 makes the line bolder */
+  text-decoration-color: #e74c3c; /* optional: red cross line */
+}
+
