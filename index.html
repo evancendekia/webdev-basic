@@ -14,11 +14,69 @@
             margin-right: auto;
             display: block;
         }
+        .main-header {
+            /* background-image: linear-gradient(rgb(197, 141, 137), rgb(252, 232, 204)); */
+            background-image: linear-gradient(rgb(255, 213, 2), rgb(255, 234, 150));
+            position: fixed;
+            top: 0;
+            right: 0; 
+            left: 0;
+            height: 48px;  
+        }
+        .header-info {
+            text-align: left;
+            color: rgb(219, 84, 75);
+            position: absolute;
+            left: 0;
+            padding: 0;
+            margin: 14px 14px 0 14px;
+        }
+        .header-info a {
+            padding: 0;
+            text-decoration: none;
+        }
+        .header-info a:hover {
+            background-color: transparent
+        }
+        nav {
+            position: absolute;
+            right: 0;
+            display: flex;
+        }
+        a {
+            text-decoration: none;
+            /* color: rgb(219, 84, 75); */
+            color: rgb(28, 27, 27);
+            padding: 15px;
+            float: left;
+        }
+        a:hover {
+            /* background-color: burlywood; */
+            background-color: rgb(28, 27, 27);
+            color: white;
+        }
+        .jumbotron {
+            margin-top: 5%;
+        }
     </style>
 </head>
 <body>
-    <h1> Lego Shop</h1>
-    <p> we are selling lego</p>
-    <img src="./assets/lego shop banner.png" alt="Banner Image" style="display: block; margin: 0 auto;">
+    <header>
+        <div class="main-header" >
+        <h3 class="header-info"> 
+            <a href="index.html"> Lego Shop </a>  
+        </h3>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Price</a>
+            <a href="">About Us</a>
+        </nav>
+        </div>
+    </header>
+    <div class="jumbotron" >
+        <h1> Lego Shop</h1>
+        <p> we are selling lego</p>
+        <img src="./assets/lego shop banner.png" alt="Banner Image" style="display: block; margin: 0 auto;">
+    </div>
 </body>
 </html>
