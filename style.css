@@ -15,15 +15,44 @@ h1, h2, h3, p {
     flex-direction: column;
     margin: 10px;
     background-color: gainsboro;
+    max-width: 25%;
 }
 .portrait {
     width: 260px;
     height: 350px;
 }
-.landscape {
+/* .landscape {
     width: 350px;
     height: 240px;
+} */
+
+.image-frame {
+  /* width: 260px;              any size you want */
+  aspect-ratio: 4 / 3;       /* force 4:3 */
+  background: white;
+
+  display: flex;
+  align-items: center;       /* vertical center */
+  justify-content: center;   /* horizontal center */
+
+  overflow: hidden;
+  border-radius: 8px; 
+  margin: 10px;
+  padding: 10px;
 }
+
+.image-frame img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;       /* keeps transparency clean */
+}
+
+.item h3{
+    overflow-wrap: break-word; 
+    margin: 0 10px;
+}
+
+
 h3, p {
    text-align: center;
    padding: 5px;
@@ -112,4 +141,35 @@ button:hover {
   text-decoration-thickness: 3px; /* 🔥 makes the line bolder */
   text-decoration-color: #e74c3c; /* optional: red cross line */
 }
+div.about {
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    /* background-color: #201D48; */
+    background : linear-gradient( 90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.18) 100% ),#141414;
+    width: 60%;
+}
 
+.about {
+    /* text-align: left; */
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+div.image-about {
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+img.about-us {
+    width: 300px;
+    border-radius: 10px;
+}
+.about p{
+    color: white
+}
