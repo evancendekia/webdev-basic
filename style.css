@@ -1,3 +1,6 @@
+*{
+    font-family: "Open Sans", sans-serif;
+}
 .title {
     font-style: italic;
     color: rgb(0, 0, 0);
@@ -25,6 +28,10 @@ h1, h2, h3, p {
     width: 350px;
     height: 240px;
 } */
+.landscape {
+   max-width: 100%;
+   max-height: 240px;
+}
 
 .image-frame {
   /* width: 260px;              any size you want */
@@ -222,4 +229,11 @@ footer {
     width: 100%;
     padding-top: 5px;
     border-top: 1px solid rgb(146, 168, 133);
+}
+
+@media (max-width: 600px) {
+  * {
+      font-size: 2vw;
+      margin: 2px;
+    }
 }
